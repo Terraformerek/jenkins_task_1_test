@@ -33,6 +33,6 @@ public class AggregatorTest {
     Aggregator aggregator = new Aggregator();
     aggregator.addValue(10.0);
     aggregator.reset();
-    assertEquals(0.0, aggregator.getSum(), 0.0001);
+    assertEquals(0.0, aggregator.getSum());;
     }
 }
