@@ -30,9 +30,10 @@ public class AggregatorTest {
 
     @Test
     void testReset() {
-    Aggregator aggregator = new Aggregator();
-    aggregator.addValue(10.0);
-    aggregator.reset();
-    assertEquals(0.0, aggregator.getSum());;
+    Aggregator agr = new Aggregator();
+    double val = 20;
+    agr.addValue(val);
+    agr.reset();
+    assertThat(agr.getSum()).isZero();
     }
 }
